@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.timofiihorlov_create.twa",
+        "sha256_cert_fingerprints": ["30:D6:C7:2C:B0:90:8F:B5:A7:EA:69:68:D3:95:94:52:24:BE:27:30:07:2B:84:C3:24:9A:25:0C:4A:0B:01:C6"]
+      }
+    }]
